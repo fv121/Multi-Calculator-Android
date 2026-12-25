@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This project has a successor.** `Multi-Calculator-Android` is no longer under active development.
+> All future work continues in **[Calcuverse](https://github.com/Yang-s-Codehub/Calcuverse)** — a rebuilt calculator with a modern UI, a more reliable calculation engine, and support for Windows, Linux, macOS, and Android.
+
 -[English](README.md)
 
 -[中文](README_zh.md)
